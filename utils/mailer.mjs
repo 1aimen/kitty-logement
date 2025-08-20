@@ -21,20 +21,6 @@ try {
 const formattedContent = newItems.map((item, i) => `${i + 1}. ${item}`).join('\n');
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 var transport = nodemailer.createTransport(smtpTransport({
     service: 'gmail',
     auth: {
