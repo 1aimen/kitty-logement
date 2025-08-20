@@ -9,7 +9,7 @@ const userAgentStrings = [
 ];
 
 const knownListItems = [
-  '283,05 € Orsay-Fleming 21,', // Example baseline item
+  "283,05 € Orsay-Fleming"
   // Add more known ones here
 ];
 
